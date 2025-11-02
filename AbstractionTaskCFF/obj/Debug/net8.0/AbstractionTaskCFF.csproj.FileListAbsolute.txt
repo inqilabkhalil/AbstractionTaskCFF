@@ -1,0 +1,14 @@
+/Users/inqilab/Desktop/AbstractionTaskCFF/AbstractionTaskCFF/bin/Debug/net8.0/AbstractionTaskCFF
+/Users/inqilab/Desktop/AbstractionTaskCFF/AbstractionTaskCFF/bin/Debug/net8.0/AbstractionTaskCFF.deps.json
+/Users/inqilab/Desktop/AbstractionTaskCFF/AbstractionTaskCFF/bin/Debug/net8.0/AbstractionTaskCFF.runtimeconfig.json
+/Users/inqilab/Desktop/AbstractionTaskCFF/AbstractionTaskCFF/bin/Debug/net8.0/AbstractionTaskCFF.dll
+/Users/inqilab/Desktop/AbstractionTaskCFF/AbstractionTaskCFF/bin/Debug/net8.0/AbstractionTaskCFF.pdb
+/Users/inqilab/Desktop/AbstractionTaskCFF/AbstractionTaskCFF/obj/Debug/net8.0/AbstractionTaskCFF.GeneratedMSBuildEditorConfig.editorconfig
+/Users/inqilab/Desktop/AbstractionTaskCFF/AbstractionTaskCFF/obj/Debug/net8.0/AbstractionTaskCFF.AssemblyInfoInputs.cache
+/Users/inqilab/Desktop/AbstractionTaskCFF/AbstractionTaskCFF/obj/Debug/net8.0/AbstractionTaskCFF.AssemblyInfo.cs
+/Users/inqilab/Desktop/AbstractionTaskCFF/AbstractionTaskCFF/obj/Debug/net8.0/AbstractionTaskCFF.csproj.CoreCompileInputs.cache
+/Users/inqilab/Desktop/AbstractionTaskCFF/AbstractionTaskCFF/obj/Debug/net8.0/AbstractionTaskCFF.dll
+/Users/inqilab/Desktop/AbstractionTaskCFF/AbstractionTaskCFF/obj/Debug/net8.0/refint/AbstractionTaskCFF.dll
+/Users/inqilab/Desktop/AbstractionTaskCFF/AbstractionTaskCFF/obj/Debug/net8.0/AbstractionTaskCFF.pdb
+/Users/inqilab/Desktop/AbstractionTaskCFF/AbstractionTaskCFF/obj/Debug/net8.0/AbstractionTaskCFF.genruntimeconfig.cache
+/Users/inqilab/Desktop/AbstractionTaskCFF/AbstractionTaskCFF/obj/Debug/net8.0/ref/AbstractionTaskCFF.dll
